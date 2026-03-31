@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5efe7;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #4a3727;
+}
+
+header p {
+    font-size: 1rem;
+    color: #7c6b5a;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.project-card {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    border: 1px solid #e0d5c8;
+    transition: transform 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-3px);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.project-card h2 {
+    color: #4a3727;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #7c6b5a;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.project-meta {
+    margin-bottom: 20px;
+}
+
+.aula {
+    background: #f0e7db;
+    color: #8b6b4d;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.7rem;
+    display: inline-block;
+}
+
+.project-link {
+    display: block;
+    background: #9b7b5c;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.project-link:hover {
+    background: #7d5f42;
+}
+
+footer {
+    text-align: center;
+    color: #9b8b7a;
+    padding-top: 30px;
+    border-top: 1px solid #e0d5c8;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+    
+    header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .projects-grid {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-card {
+        padding: 20px;
+    }
+    
+    .card-icon {
+        font-size: 2rem;
+    }
+}
